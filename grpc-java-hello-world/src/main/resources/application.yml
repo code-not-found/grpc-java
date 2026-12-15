@@ -1,0 +1,18 @@
+spring:
+  grpc:
+    server:
+      # the port on which the gRPC server listens
+      port: 9090
+    client:
+      channel:
+        # the channel named in @ImportGrpcClients(target = "helloworld")
+        helloworld:
+          # the address of the gRPC server: our own server, on the port above
+          target: static://localhost:${spring.grpc.server.port}
+
+logging:
+  level:
+    root: WARN
+    com.codenotfound: INFO
+    # shows which gRPC services are registered and on which port the server listens
+    org.springframework.grpc.server: INFO
