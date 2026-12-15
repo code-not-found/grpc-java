@@ -18,24 +18,11 @@ Spring Boot 4.2 includes gRPC support, based on [Spring gRPC](https://spring.io/
 
 ## Tutorials
 
-The tutorials are ordered as a learning path. If you are new to gRPC, start at the top.
-
 _Would you like to see another tutorial? [Open an issue](https://github.com/code-not-found/grpc-java/issues)._
 
-### Basics
-
-| Tutorial | What you will learn | Status |
-| --- | --- | --- |
-| [gRPC Java Hello World Example](grpc-java-hello-world/README.md) | Define a service with Protocol Buffers, generate the code with Maven, implement the server and call it with a blocking stub | Up to date |
-| gRPC Java Streaming Example | Server streaming, client streaming and bidirectional streaming | Planned ([#1](https://github.com/code-not-found/grpc-java/issues/1)) |
-
-### Robust services
-
-| Tutorial | What you will learn | Status |
-| --- | --- | --- |
-| gRPC Java Error Handling Example | Report errors with status codes and handle them in the client | Planned ([#2](https://github.com/code-not-found/grpc-java/issues/2)) |
-| gRPC Java Interceptors Example | Add cross-cutting logic to every call, and send metadata (headers) with a call | Planned ([#3](https://github.com/code-not-found/grpc-java/issues/3)) |
-| gRPC Java Deadlines Example | Make sure a client doesn't wait forever, and stop work the client has given up on | Planned ([#4](https://github.com/code-not-found/grpc-java/issues/4)) |
+| Tutorial | What you will learn |
+| --- | --- |
+| [gRPC Java Hello World Example](grpc-java-hello-world/README.md) | Define a service with Protocol Buffers, generate the code with Maven, implement the server and call it with a blocking stub |
 
 ## Requirements
 
