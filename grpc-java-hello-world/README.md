@@ -459,7 +459,7 @@ The result is a successful build. The server registers our service next to the r
 ```text
  :: Spring Boot ::                (v4.2.0)
 
-2026-12-15T14:23:54.582+01:00  INFO 20272 --- [           main] c.c.grpc.SpringGrpcApplicationTest       : Starting SpringGrpcApplicationTest using Java 25.0.5.1 with PID 20272 (started by Wim in D:\repos\grpc-java\grpc-java-hello-world)
+2026-12-15T14:23:54.582+01:00  INFO 20272 --- [           main] c.c.grpc.SpringGrpcApplicationTest       : Starting SpringGrpcApplicationTest using Java 25.0.5.1 with PID 20272 (started by CodeNotFound in D:\repos\grpc-java\grpc-java-hello-world)
 2026-12-15T14:23:54.583+01:00  INFO 20272 --- [           main] c.c.grpc.SpringGrpcApplicationTest       : No active profile set, falling back to 1 default profile: "default"
 2026-12-15T14:23:55.247+01:00  INFO 20272 --- [           main] o.s.grpc.server.NettyGrpcServerFactory   : Registered gRPC service: com.codenotfound.grpc.helloworld.HelloWorldService
 2026-12-15T14:23:55.248+01:00  INFO 20272 --- [           main] o.s.grpc.server.NettyGrpcServerFactory   : Registered gRPC service: grpc.reflection.v1.ServerReflection
