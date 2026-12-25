@@ -1,5 +1,7 @@
 # gRPC Java Hello World Example
 
+_This tutorial is also on [codenotfound.com](https://codenotfound.com/blog/grpc-java-hello-world/)._
+
 This guide walks you through the process of creating a [gRPC](https://grpc.io/) service and a client that calls it, using [grpc-java](https://github.com/grpc/grpc-java), [Spring Boot](https://spring.io/projects/spring-boot) and [Maven](https://maven.apache.org/). It is the starting point for the other tutorials in this repository, so it is a good place to begin if you are new to gRPC.
 
 ## What You Will Build
@@ -8,7 +10,7 @@ You will build a Spring Boot application with a Hello World **gRPC server** that
 
 ## What You Need
 
-* About 15 minutes
+* About 14 minutes to read
 * A favorite text editor or IDE
 * A JDK, version 17 or later. The example uses Java 25.
 * Nothing else: the Maven wrapper downloads Maven for you, and the build downloads the Protocol Buffers compiler, so you don't need to install Maven or `protoc`.
